@@ -394,3 +394,14 @@ footer {
   .logo-main h1 { font-size: 2.8rem; }
   .main-title { font-size: 2.3rem; }
 }
+
+/* Easter Eggs */
+.invisible-link {
+    text-decoration: none !important;
+    color: inherit !important;
+    cursor: text;
+}
+
+.invisible-link:hover {
+    cursor: pointer;
+}

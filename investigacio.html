@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accés restringit | Investigació Ripollès</title>
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: #00ff00;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            flex-direction: column;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            border: 2px solid #00ff00;
+            padding: 50px;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.4);
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #00ff00;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .alert {
+            color: #ff0000;
+            font-weight: bold;
+            margin-top: 20px;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        .details {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: #4CAF50;
+            text-align: left;
+        }
+
+        .restricted {
+            font-size: 1.2rem;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .back-link {
+            margin-top: 50px;
+            color: #444;
+            text-decoration: none;
+            font-size: 0.7rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Accés restringit</h1>
+        <p class="restricted">Fitxer corrupte. Algú ha manipulat aquesta investigació.</p>
+        
+        <div class="alert">
+            ERROR 403 - ACCÉS DENEGAT
+        </div>
+
+        <div class="details">
+            ID_REGISTRE: 2026-XQ-40291<br>
+            USUARI: [REDACTED]<br>
+            IP: 213.97.XXX.XXX<br>
+            INTENT D'ACCÉS REGISTRAT AL SERVIDOR CENTRAL...<br>
+            TRANSFERÈNCIA DE DADES INTERROMPUDA.
+        </div>
+    </div>
+    
+    <a href="index.html" class="back-link">Abandonar sistema</a>
+    
+    <script>
+        // Efecto de sonido o consolelog para nerds
+        console.warn("Accés no autoritzat detectat. Petició transmesa als Mossos d'Esquadra.");
+    </script>
+</body>
+</html>
