@@ -8,152 +8,172 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header id="main-header">
-        <div class="top-bar">
-            <span id="current-date">Dimecres, 27 de març de 2026</span>
-            <div class="header-links">
-                <a href="#">Subscriu-te</a>
-                <a href="#">Inicia sessió</a>
+    <!-- 1. BARRA D'ÚLTIMA HORA -->
+    <div id="breaking-bar">
+        <div class="ticker-content">
+            ÚLTIMA HORA: Investiguen la mort sobtada d’un veí de Ribes de Freser al refugi de les Planelles ••••• ÚLTIMA HORA: Investiguen la mort sobtada d’un veí de Ribes de Freser al refugi de les Planelles ••••• ÚLTIMA HORA: Investiguen la mort sobtada d’un veí de Ribes de Freser al refugi de les Planelles
+        </div>
+    </div>
+
+    <header class="container">
+        <div class="top-info">
+            <span>Dimecres, 27 de març de 2026</span>
+            <div class="nav-links">
+                <a href="#">Newsletter</a> | <a href="#">Subscriu-te</a>
             </div>
         </div>
-        <div class="logo-area">
-            <h1 id="site-logo">DIARI DEL RIPOLLÈS</h1>
+        
+        <!-- 2. CABECERA PROFESIONAL -->
+        <div class="logo-main">
+            <h1>DIARI DEL RIPOLLÈS</h1>
         </div>
+
         <nav id="main-nav">
             <ul>
-                <li><a href="#" class="active">Actualitat</a></li>
-                <li><a href="#">Successos</a></li>
+                <li><a href="#">Actualitat</a></li>
+                <li><a href="#" style="color:red">Successos</a></li>
                 <li><a href="#">Política</a></li>
-                <li><a href="#">Cultura</a></li>
-                <li><a href="#">Esports</a></li>
+                <li><a href="#">Societat</a></li>
+                <li><a href="#">Opinió</a></li>
             </ul>
         </nav>
     </header>
 
-    <main id="content-area">
-        <div class="container">
-            <!-- Breaking News Banner -->
-            <div id="breaking-news">
-                <span class="label">DARRERA HORA</span>
-                <p>Els Mossos d'Esquadra amplien la investigació sobre la mort a les Planelles.</p>
-            </div>
-
-            <div class="grid-layout">
-                <!-- Main Article -->
-                <article id="main-article">
-                    <header class="article-header">
-                        <span class="category">SUCCESSOS</span>
-                        <h2 id="article-title">Misteriosa mort al refugi de les Planelles sacseja el Ripollès</h2>
-                        <h3 id="article-subtitle">Un veí de Ribes de Freser mor sobtadament durant una excursió a la serra de Montgrony</h3>
-                        
-                        <div class="article-meta">
-                            <div class="author-info">
-                                <span class="author-name">Per <strong>Marc Prat</strong></span>
-                                <span class="pub-date">27/03/2026 | 08:30h</span>
-                            </div>
-                            <div class="share-buttons">
-                                <button type="button" class="share-btn" aria-label="Share on Facebook">F</button>
-                                <button type="button" class="share-btn" aria-label="Share on X">X</button>
-                                <button type="button" class="share-btn" aria-label="Share via Email">@</button>
-                            </div>
+    <main class="container">
+        <div class="main-grid">
+            
+            <!-- 3. NOTICIA PRINCIPAL -->
+            <article id="news-article">
+                <header class="article-header">
+                    <span class="kicker">SUCCESSOS EN DIRECTE</span>
+                    <h2 class="main-title">Misteriosa mort al refugi de les Planelles sacseja el Ripollès</h2>
+                    
+                    <div class="meta-box">
+                        <div class="author">
+                            Per <strong>Marc Prat</strong> | <span style="text-transform:uppercase;">Gombrèn</span>
                         </div>
-                    </header>
+                        <div class="dates">
+                            <span>Publicat: 27/03/2026 – 16:42h</span> | 
+                            <span>Actualitzat: 28/03/2026 – 09:12h</span>
+                        </div>
+                    </div>
+                </header>
 
-                    <figure class="main-image-container">
-                        <img src="cassa.jpeg" alt="Refugi de les Planelles a la serra de Montgrony" id="hero-img">
-                        <figcaption>Imatge del refugi de les Planelles, on han tingut lloc els fets. / <span>Diari del Ripollès</span></figcaption>
-                    </figure>
+                <!-- 4. IMAGEN REALISTA -->
+                <figure class="main-img">
+                    <img src="cassa.jpeg" alt="Imatge del refugi de les Planelles a la Serra de Montgrony">
+                    <figcaption class="img-caption">
+                        Imatge del refugi de les Planelles, on han tingut lloc els fets aquest migdia. / <span>D.R.</span>
+                    </figcaption>
+                </figure>
 
-                    <div class="article-body">
-                        <p class="lead"><strong>Gombrèn, 27 de març de 2026</strong> — El Ripollès es desperta avui amb una notícia tràgica i envoltada d’incògnites. Ahir al migdia, un home de 51 anys, veí de Ribes de Freser, va morir de forma sobtada mentre es trobava al refugi de les Planelles, a la serra de Montgrony.</p>
-                        
-                        <p>Segons fonts properes, la víctima es trobava fent una excursió amb la seva filla quan va començar a trobar-se malament poc després de dinar. A causa de la manca de cobertura a la zona, no es va poder alertar als serveis d’emergència a temps.</p>
+                <!-- 8. PUBLICIDAD FAKE TOP -->
+                <div class="ad-banner">
+                    <span class="ad-label">PUBLICITAT</span>
+                    <img src="ad_restaurant.png" alt="Anunci Restaurant Can Jordi">
+                </div>
 
-                        <p>Els primers indicis apunten a una possible mort per causes naturals, tot i que els Mossos d’Esquadra han obert una investigació per aclarir els fets. El cos ha estat traslladat a l’Institut de Medicina Legal, on se li practicarà l’autòpsia en les pròximes hores.</p>
+                <div class="article-content">
+                    <p><strong>Gombrèn</strong> — El Ripollès es desperta avui amb una notícia tràgica i envoltada d’incògnites. Ahir al migdia, un home de 51 anys, veí de Ribes de Freser, va morir de forma sobtada mentre es trobava al **refugi de les Planelles**, a la **serra de Montgrony**.</p>
+                    
+                    <p>Segons fonts properes, la víctima es trobava fent una excursió amb la seva filla quan va començar a trobar-se malament poc després de dinar. A causa de la manca de cobertura a la zona, no es va poder alertar als serveis d’emergència a temps.</p>
 
-                        <blockquote>
-                            "És una notícia que ha deixat tothom glassat; la família es troba totalment devastada en aquests moments tan difícils."
-                        </blockquote>
+                    <p>Els primers indicis apunten a una possible mort per causes naturals, tot i que els **Mossos d’Esquadra** han obert una investigació per aclarir els fets. El cos ha estat traslladat a l’Institut de Medicina Legal, on se li practicarà l’autòpsia en les pròximes hores.</p>
 
-                        <p>La víctima, coneguda a la comarca, era propietari d’una fusteria amb una llarga tradició familiar i molt arrelada al territori. Diversos veïns han expressat la seva commoció per la notícia.</p>
+                    <p>La víctima, coneguda a la comarca, era propietari d’una fusteria amb una llarga tradició familiar i molt arrelada al territori. Diversos veïns han expressat la seva commoció per la notícia.</p>
 
-                        <p>Fonts municipals han confirmat que la investigació comptarà amb la col·laboració de diverses comissaries de la comarca, fet poc habitual en casos d’aquest tipus.</p>
+                    <p>Fonts municipals han confirmat que la investigació comptarà amb la col·laboració de diverses comissaries de la comarca, fet poc habitual en casos d’aquest tipus.</p>
 
-                        <p>Tot i que no es descarta cap hipòtesi, les autoritats demanen prudència davant els rumors que han començat a circular pel poble.</p>
+                    <p>Tot i que no es descarta cap hipòtesi, les autoritats demanen prudència davant els rumors que han començat a circular pel poble.</p>
 
-                        <p>La investigació continua oberta.</p>
+                    <!-- 7. FRASE FINAL SOSPITOSA -->
+                    <p class="suspicious-phrase">
+                        Fonts properes a la investigació no descarten cap hipòtesi, inclosa la intervenció de terceres persones.
+                    </p>
+
+                    <p>La investigació continua oberta.</p>
+                </div>
+
+                <!-- 10. NOTICIA RELACIONADA -->
+                <div class="related-block">
+                    <h4>TAMBÉ ET POT INTERESSAR</h4>
+                    <a href="#">Una família de Ribes sorprèn el poble amb una reforma inesperada fa un any</a>
+                </div>
+
+                <!-- 6. COMENTARIOS DE LECTORES -->
+                <section class="comments-section">
+                    <h3>COMENTARIS (3)</h3>
+                    
+                    <div class="comment">
+                        <span class="comment-user">Lluís R.</span>
+                        <p class="comment-text">"Això no és normal, aquest home estava perfectament fa uns dies"</p>
                     </div>
 
-                    <div class="tags">
-                        <span>TEMES:</span>
-                        <a href="#">Gombrèn</a>
-                        <a href="#">Ribes de Freser</a>
-                        <a href="#">Successos</a>
-                        <a href="#">Pirineus</a>
+                    <div class="comment">
+                        <span class="comment-user">Montserrat F.</span>
+                        <p class="comment-text">"Al poble fa temps que es deia que aquesta família amagava coses"</p>
                     </div>
-                </article>
 
-                <!-- Sidebar -->
-                <aside id="sidebar">
-                    <section class="sidebar-section">
-                        <h4 class="sidebar-title">MÉS LLEGIT</h4>
-                        <div class="related-news">
-                            <article class="mini-article">
-                                <a href="#">
-                                    <div class="mini-thumb">
-                                        <img src="alcaldessa.png" alt="Sílvia Orriols alcaldessa de Ripoll">
-                                    </div>
-                                    <h5 id="side-news-1">L’alcaldessa de Ribes defensa la gestió municipal davant les crítiques</h5>
-                                </a>
-                            </article>
-                            <article class="mini-article">
-                                <a href="#">
-                                    <div class="mini-thumb">
-                                        <img src="turisme.png" alt="Turisme rural Ripollès">
-                                    </div>
-                                    <h5 id="side-news-2">Augment del turisme rural al Ripollès durant la darrera setmana</h5>
-                                </a>
-                            </article>
-                            <article class="mini-article">
-                                <a href="#">
-                                    <h5 id="side-news-3">Previsió de neu per sobre dels 1.200 metres al Ripollès</h5>
-                                </a>
-                            </article>
-                        </div>
-                    </section>
+                    <div class="comment">
+                        <span class="comment-user">Anònim</span>
+                        <p class="comment-text">"No tot és el que sembla en aquest cas..."</p>
+                    </div>
+                </section>
+            </article>
 
-                    <section class="sidebar-section">
-                        <h4 class="sidebar-title">DARRERA HORA</h4>
-                        <ul class="live-feed">
-                            <li><strong>10:15h</strong> - Inici de les obres al centre de Ripoll.</li>
-                            <li><strong>09:45h</strong> - El tren de la Pobla recupera la normalitat.</li>
-                            <li><strong>08:30h</strong> - Troben un senderista perdut a Queralbs.</li>
-                        </ul>
-                    </section>
-                </aside>
-            </div>
+            <!-- 5. NOTICIAS SECUNDARIAS (COLUMNA LATERAL) -->
+            <aside id="sidebar-content">
+                <div class="sidebar-box">
+                    <h4 class="sidebar-title">MÉS LLEGIT</h4>
+                    <div class="side-news-list">
+                        <article class="side-news">
+                            <div class="side-thumb">
+                                <img src="neu.png" alt="Carretera tallada per neu">
+                            </div>
+                            <a href="#" style="text-decoration:none; color:inherit;">
+                                <h5>Tall a la carretera de Campdevànol per neu i gel a la calçada</h5>
+                            </a>
+                        </article>
+                        
+                        <article class="side-news">
+                            <div class="side-thumb">
+                                <img src="alcaldessa.png" alt="Sílvia Orriols">
+                            </div>
+                            <a href="#" style="text-decoration:none; color:inherit;">
+                                <h5>L’alcaldessa de Ribes defensa la gestió municipal davant l'oposició</h5>
+                            </a>
+                        </article>
+
+                        <article class="side-news">
+                            <div class="side-thumb">
+                                <img src="turisme.png" alt="Turisme Ripollès">
+                            </div>
+                            <a href="#" style="text-decoration:none; color:inherit;">
+                                <h5>Augment del turisme rural al Ripollès durant la darrera setmana</h5>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 8. PUBLICIDAD FAKE SIDE -->
+                <div class="ad-sidebar">
+                    <span class="ad-label">PROMOTORITZAT</span>
+                    <a href="#"><img src="ad_turisme.png" alt="Vall de Núria - Ripollès"></a>
+                </div>
+            </aside>
+
         </div>
     </main>
 
-    <footer id="main-footer">
-        <div class="container footer-grid">
+    <footer>
+        <div class="container footer-content">
             <div class="footer-logo">DIARI DEL RIPOLLÈS</div>
-            <div class="footer-links">
-                <h6>SECCIONS</h6>
-                <a href="#">Actualitat</a>
-                <a href="#">Opinió</a>
-                <a href="#">Cultura</a>
-                <a href="#">Esports</a>
-            </div>
-            <div class="footer-legal">
-                <p>&copy; 2026 Diari del Ripollès S.L. Tots els drets reservats.</p>
-                <div class="socials">
-                    <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a>
-                </div>
+            <div class="legal" style="font-family:var(--ui-font); font-size:0.75rem;">
+                © 2026 Diari del Ripollès S.L. - Tots els drets reservats.
             </div>
         </div>
     </footer>
